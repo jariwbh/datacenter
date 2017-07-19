@@ -4,15 +4,15 @@
   "license": "MIT",
   "angular-cli": {},
   "engines": {
-  "node": "8.1.4"
+    "node": "8.1.4"
   },
   "scripts": {
-    "start": "http-server",
+    "start": "node init && http-server",
     "lint": "tslint \"src/**/*.ts\"",
     "test": "ng test",
     "pree2e": "webdriver-manager update",
     "e2e": "protractor",
-    "preinstall": "npm install -g angular-cli && npm install -g webpack && npm install -g @ngtools/webpack"
+    "preinstall": "npm install -g angular-cli && npm install -g webpack && npm install -g @ngtools/webpack",
     "postinstall": "ng build"
   },
   "private": true,
@@ -43,6 +43,5 @@
     "tslint": "3.13.0",
     "typescript": "2.0.0"
   },
-  "devDependencies": {
-  }
+  "devDependencies": {}
 }
